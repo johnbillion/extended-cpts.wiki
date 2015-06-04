@@ -195,7 +195,7 @@ Additionally, just the output of any column can be restricted so it's only shown
 'my_column' => array(
 	'title'    => 'Editor-Only Column',
 	'meta_key' => 'foo',
-	'cap'      => 'edit_post',
+	'post_cap' => 'edit_post',
 ),
 ```
 
