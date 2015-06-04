@@ -2,7 +2,19 @@ The `admin_cols` argument allows you to create various columns on the post type 
 
 Extended CPTs provides built-in columns which display post meta fields, taxonomy terms, featured images, post fields, Posts 2 Posts connections, and custom callback functions. Column sorting will be handled where appropriate (for post meta, taxonomy terms, and post fields), and output is escaped for safety.
 
-Example:
+* [Example](#example)
+* [Available column types](#available-column-types)
+  * [Post Meta Field](#post-meta-field)
+  * [Taxonomy Term(s)](#taxonomy-terms)
+  * [Featured Image](#featured-image)
+  * [Post Field](#post-field)
+  * [Posts 2 Posts Connection](#posts-2-posts-connection)
+  * [Custom Callback](#custom-callback)
+* [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
+* [Default Sort Column](#default-sort-column)
+* [Optional Parameters](#optional-parameters)
+
+## Example
 
 ```php
 register_extended_post_type( 'article', array(
