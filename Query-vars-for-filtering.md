@@ -1,4 +1,4 @@
-Extended CPTs provides a mechanism for registering public query vars which allow users to filter your post type archives by various fields. This also works in `WP_Query`, which makes filtering custom post type listings very powerful and dead easy.
+Extended CPTs provides a mechanism for registering public query vars which allow users to filter your post type archives by various fields. This also works in `WP_Query`, although the main advantage is the fact these are _public_ query vars accessible via URL parameters.
 
 Think of these as the front-end equivalent of list table filters in the admin area, minus the UI.
 
