@@ -165,7 +165,7 @@ If you don't want to use one of Extended CPT's built-in column types, you can us
 ),
 ```
 
-## Restricting column visibility by user capability
+## Restricting Visibility by User Capability
 
 Any column can be restricted so it's only shown to users with a given capability by using the `cap` parameter:
 
