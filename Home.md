@@ -8,7 +8,7 @@ Admin UI:
 * [[Admin filters]]
 * [[Other admin parameters]]
 
-Front End Parameters:
+Front End:
 
 * [[Custom permalink structures]]
 * [[Query vars for sorting]]
