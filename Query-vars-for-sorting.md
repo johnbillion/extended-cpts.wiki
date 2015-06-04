@@ -2,7 +2,7 @@ Extended CPTs provides a mechanism for registering values for the public `orderb
 
 Think of these as the front-end equivalent of sortable columns in the admin area, minus the UI.
 
-The array keys in the `site_sortables` array are used for the `orderby` values, which is `my_foo` and `my_genre` in the example below.
+The array keys in the `site_sortables` array are used for the `orderby` value, which is `my_foo` and `my_genre` in the example below.
 
 ## Example
 
