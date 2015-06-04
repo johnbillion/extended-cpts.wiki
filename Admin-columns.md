@@ -1,0 +1,174 @@
+The `admin_cols` argument allows you to create various columns on the post type listing screen without having to deal with WordPress' long-winded actions and filters for list table columns.
+
+Extended CPTs provides built-in columns which display post meta fields, taxonomy terms, featured images, post fields, Posts 2 Posts connections, and custom callback functions. Column sorting will be handled where appropriate (for post meta, taxonomy terms, and post fields), and output is escaped for safety.
+
+Example:
+
+```php
+register_extended_post_type( 'article', array(
+
+	'admin_cols' => array(
+		// A featured image column:
+		'featured_image' => array(
+			'title'          => 'Illustration',
+			'featured_image' => 'thumbnail'
+		),
+		// A post field column:
+		'published' => array(
+			'title'       => 'Published',
+			'meta_key'    => 'published_date',
+			'date_format' => 'd/m/Y'
+		),
+		// A taxonomy terms column:
+		'genre' => array(
+			'taxonomy' => 'genre'
+		),
+	),
+
+) );
+```
+
+## Available column types
+
+### Post Meta Field
+
+Display the value of a meta field by using the `meta_key` parameter:
+
+```php
+'foo' => array(
+	'title'    => 'Foo',
+	'meta_key' => 'foo',
+),
+```
+
+If the meta field represents a Unix or MySQL timestamp, you can format the output as such using the `date_format` parameter. The value gets passed to PHP's `date()` function, so any standard date format is accepted.
+
+```php
+'start_date' => array(
+	'title'       => 'Start Date',
+	'meta_key'    => 'start_date',
+	'date_format' => 'D, d M Y',
+),
+```
+
+### Taxonomy Term(s)
+
+Display a taxonomy's terms by using the `taxonomy` parameter:
+
+```php
+'genre' => array(
+	'title'    => 'Genre',
+	'taxonomy' => 'genre',
+),
+```
+
+Multiple terms will be comma separated.
+
+You can control where each term links to with the `link` parameter, which accepts `view`, `edit`, or `list` as its value.
+
+```php
+'genre' => array(
+	'title'    => 'Genre',
+	'taxonomy' => 'genre',
+	'link'     => 'edit',
+),
+```
+
+`view` links to the term archive on the front end. `edit` links to the edit screen for the term. `list` links to the post type list screen for that term.
+
+### Featured Image
+
+Output the post's featured image at the size specified by using the `featured_image` parameter:
+
+```php
+'illustration' => array(
+	'title'          => 'Illustration',
+	'featured_image' => 'thumbnail',
+),
+```
+
+If necessary, you can set the image's width and/or height in pixels if you need to scale down the image in the browser.
+
+```php
+'illustration' => array(
+	'title'          => 'Illustration',
+	'featured_image' => 'thumbnail',
+	'width'          => 80,
+	'height'         => 80,
+),
+```
+
+### Post Field
+
+Any of the standard post fields (in the `wp_posts` table) can be output by using the `post_field` parameter:
+
+```php
+'last_modified' => array(
+	'title'      => 'Last Modified',
+	'post_field' => 'post_modified',
+),
+```
+
+Date fields (`post_date`, `post_date_gmt`, `post_modified`, and `post_modified_gmt`) will be formatted as dates. Other fields will also be formatted where appropriate.
+
+### Posts 2 Posts Connection
+
+Posts 2 Posts connections can be output using the `connection` parameter:
+
+```php
+'my_connection' => array(
+	'title'      => 'Connected Posts',
+	'connection' => 'my_connection',
+),
+```
+
+You can even specify a connection field and value to display connections with the corresponding field and value:
+
+```php
+'my_connection' => array(
+	'title'      => 'Connected Posts',
+	'connection' => 'my_connection',
+	'field'      => 'person',
+	'value'      => 'john',
+),
+```
+
+You can control where each connection links to with the `link` parameter, which accepts `view`, `edit`, or `list` as its value.
+
+```php
+'my_connection' => array(
+	'title'      => 'Connected Posts',
+	'connection' => 'my_connection',
+	'link'       => 'list',
+),
+```
+
+`view` links to the connected post permalink. `edit` links to the edit screen for the connected post. `list` links to the post type list screen for the connection.
+
+### Custom Callback
+
+If you don't want to use one of Extended CPT's built-in column types, you can use a custom callback function to output your column value by using the `function` parameter. Anything callable can be passed as the value, such as a function name or a closure.
+
+```php
+'my_column' => array(
+	'title'    => 'Hello World',
+	'function' => function() {
+		echo 'Hello, World!';
+	},
+),
+```
+
+```php
+'my_column' => array(
+	'title'    => 'Hello World',
+	'function' => 'my_custom_function',
+),
+```
+
+## Optional Parameters
+
+- title
+- default
+- cap
+- post_cap
+- sortable
