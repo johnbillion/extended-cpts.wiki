@@ -165,10 +165,42 @@ If you don't want to use one of Extended CPT's built-in column types, you can us
 ),
 ```
 
+## Restricting column visibility by user capability
+
+Any column can be restricted so it's only shown to users with a given capability by using the `cap` parameter:
+
+```php
+'my_column' => array(
+	'title'    => 'Admin-Only Column',
+	'meta_key' => 'foo',
+	'cap'      => 'manage_options',
+),
+```
+
+Additionally, just the output of any column can be restricted so it's only shown to users with a given capability for the current row's post by using the `post_cap` parameter. The column will be shown to all users, but the value for each row will only be shown to users with the capability when applied to the row's post.
+
+```php
+'my_column' => array(
+	'title'    => 'Editor-Only Column',
+	'meta_key' => 'foo',
+	'cap'      => 'edit_post',
+),
+```
+
+## Default Sort Column
+
+Any column can be made the default sort column (instead of the default `Title` column) by using the `default` parameter and giving it a value of `ASC` or `DESC`:
+
+```php
+'start_date' => array(
+	'title'    => 'Start Date',
+	'meta_key' => 'start_date',
+	'default'  => 'DESC',
+),
+```
+
 ## Optional Parameters
 
-- title
-- default
-- cap
-- post_cap
-- sortable
+The `title` parameter is actually optional for any column. If omitted, a title will be generated based on the meta key, taxonomy name, connection name, etc.
+
+The `sortable` parameter can be used (with a value of boolean `false`) to prevent a column from being sortable, if it normally is.
