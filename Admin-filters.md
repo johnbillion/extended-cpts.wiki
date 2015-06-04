@@ -62,7 +62,7 @@ You can also manually specify a list of values if you wish, either as a list or 
 
 ### Post Meta Field Search Box
 
-Displays a text input for searching for posts that have that value for the given meta key:
+Displays a text input for searching for posts that have that value for the given meta key. Uses a `LIKE '%{value}%'` query in SQL.
 
 ```php
 'foo' => array(
