@@ -23,7 +23,7 @@ register_extended_post_type( 'article', array(
 
 This allows your post type archive to be filtered thusly:
 
-`example.com/articles/?foo=bar
+`example.com/articles/?foo=bar`
 
 It also allows you to filter posts in `WP_Query` thusly:
 
