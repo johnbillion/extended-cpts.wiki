@@ -25,6 +25,8 @@ register_extended_post_type( 'article', array(
 			'title'          => 'Illustration',
 			'featured_image' => 'thumbnail'
 		),
+		// The default Title column:
+		'title',
 		// A post field column:
 		'published' => array(
 			'title'       => 'Published',
