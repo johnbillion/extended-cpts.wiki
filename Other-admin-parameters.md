@@ -1,19 +1,5 @@
 Along with [[admin columns|Admin columns]] and [[admin filters|Admin filters]], several other parameters are available that provide functionality in the admin area.
 
-## Archive Links in Nav Menus
-
-Adding a post type archive link to a nav menu in WordPress usually requires you to use a custom link and to paste in the post type archive URL. Extended CPTs removes this need by automatically adding a post type archive entry to the top of the list of your custom post type posts on the nav menus administration screen.
-
-If you want to disable this for some reason, you can pass boolean `false` to the `archive_in_nav_menus` parameter:
-
-```php
-register_extended_post_type( 'article', array(
-
-	'archive_in_nav_menus' => false
-
-) );
-```
-
 ## Featured Image Name
 
 The "Featured Image" text used in various places in the admin area can be replaced with a more appropriate name for the featured image for your post type by using the `featured_image` parameter. For example:
@@ -38,6 +24,21 @@ register_extended_post_type( 'company', array(
 
 ) );
 ```
+
+## Archive Links in Nav Menus
+
+Adding a post type archive link to a nav menu in WordPress usually requires you to use a custom link and to paste in the post type archive URL. Extended CPTs removes this need by automatically adding a post type archive entry to the top of the list of your custom post type posts on the nav menus administration screen.
+
+If you want to disable this for some reason, you can pass boolean `false` to the `archive_in_nav_menus` parameter:
+
+```php
+register_extended_post_type( 'article', array(
+
+	'archive_in_nav_menus' => false
+
+) );
+```
+
 ## Disable Quick Edit
 
 Quick Edit functionality is enabled for all post types by default. Quick Edit can be disabled if you wish by passing boolean `false` to the `quick_edit` parameter.
