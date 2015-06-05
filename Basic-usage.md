@@ -18,7 +18,7 @@ add_action( 'init', function() {
 
 Try it. You'll have a hierarchical public post type with an admin UI, and all the labels and post updated messages will be automatically generated.
 
-Arguments for the post type go into the second parameter, and the third parameter is used to override the singular, plural, and slug arguments which are used as the basis for the post type labels, post updated messages, and permalinks.
+Arguments go into the second parameter, and the third parameter is used to override the singular, plural, and slug arguments which are used as the basis for the post type labels, post updated messages, and permalinks.
 
 ```php
 add_action( 'init', function() {
