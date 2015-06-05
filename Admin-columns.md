@@ -1,6 +1,6 @@
 The `admin_cols` argument allows you to create various columns on the post type listing screen without having to deal with WordPress' long-winded actions and filters for list table columns.
 
-Extended CPTs provides built-in columns which display post meta fields, taxonomy terms, featured images, post fields, Posts 2 Posts connections, and custom callback functions. Column sorting will be handled where appropriate (for post meta, taxonomy terms, and post fields), and output is escaped for safety.
+Extended CPTs provides built-in columns which display post meta fields, taxonomy terms, featured images, post fields, Posts 2 Posts connections, and custom callback functions. Column sorting is handled where appropriate (for post meta, taxonomy terms, and post fields), and output is escaped for safety.
 
 * [Example](#example)
 * [Available column types](#available-column-types)
