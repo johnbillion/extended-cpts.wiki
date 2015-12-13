@@ -1,6 +1,6 @@
 Registering post types:
 
-* [[Basic usage]]
+* [[Basic usage]] - `register_extended_post_type()`
 
 Admin UI:
 
