@@ -4,15 +4,15 @@ Registering post types:
 
 Admin UI:
 
-* [[Admin columns]]
-* [[Admin filters]]
-* [[Other admin parameters]]
+* [[Admin columns]] - `admin_cols`
+* [[Admin filters]] - `admin_filters`
+* [[Other admin parameters]] - `featured_image`, `enter_title_here`, `quick_edit`, `dashboard_glance`
 
 Front End:
 
-* [[Custom permalink structures]]
-* [[Query vars for sorting]]
-* [[Query vars for filtering]]
+* [[Custom permalink structures]] - `permastruct`
+* [[Query vars for sorting]] - `site_sortables`
+* [[Query vars for filtering]] - `site_filters`
 * [[Other front-end parameters]]
 
 Other:
