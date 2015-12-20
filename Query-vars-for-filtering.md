@@ -23,14 +23,14 @@ register_extended_post_type( 'article', array(
 
 This allows your post type archive to be filtered thusly:
 
-`example.com/articles/?foo=bar`
+`example.com/articles/?my_foo=bar`
 
 It also allows you to filter posts in `WP_Query` thusly:
 
 ```php
 new WP_Query( array(
 	'post_type' => 'article',
-	'foo'       => 'bar',
+	'my_foo'    => 'bar',
 ) );
 ```
 
@@ -41,7 +41,7 @@ new WP_Query( array(
 Allow posts to be filtered by an exact match on the value of the given meta key by using the `meta_key` parameter:
 
 ```php
-'foo' => array(
+'my_foo' => array(
 	'meta_key' => 'foo',
 ),
 ```
@@ -49,7 +49,7 @@ Allow posts to be filtered by an exact match on the value of the given meta key 
 You can additionally specify a `meta_query` parameter if your query var needs to provide a complex meta query filter, rather than just a match on the value. For example:
 
 ```php
-'foo' => array(
+'my_foo' => array(
 	'meta_key'   => 'foo',
 	'meta_query' => array(
 		'compare' => '>',
@@ -63,7 +63,7 @@ You can additionally specify a `meta_query` parameter if your query var needs to
 Allow posts to be filtered by a search on the value of the given meta key by using the `meta_search_key` parameter. Uses a `LIKE '%{value}%'` query in SQL.
 
 ```php
-'foo' => array(
+'my_foo' => array(
 	'meta_search_key' => 'foo',
 ),
 ```
@@ -85,7 +85,7 @@ Allow posts to be filtered by posts which contain a meta field with the given me
 Allow posts to be filtered by their taxonomy terms by using the `taxonomy` parameter. Note that this is just a wrapper for WordPress' built-in taxonomy term filtering, because posts can be filtered by their taxonomy terms by default. Watch out for query var name clashes!
 
 ```php
-'genre' => array(
+'my_genre' => array(
 	'taxonomy' => 'genre',
 ),
 ```
