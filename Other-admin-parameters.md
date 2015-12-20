@@ -51,4 +51,4 @@ register_extended_post_type( 'article', array(
 
 ## Archive Links in Nav Menus
 
-Adding a post type archive link to a nav menu in WordPress usually requires you to use a custom link and to paste in the post type archive URL. Extended CPTs removes this need by automatically adding a post type archive entry to the top of the list of your custom post type posts on the nav menus administration screen.
+Adding a post type archive link to a nav menu is now handled natively since WordPress 4.4.
