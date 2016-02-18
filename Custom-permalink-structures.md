@@ -8,7 +8,7 @@ Extended CPTs allows a custom permalink structure to be specified via the `perma
 register_extended_post_type( 'article', array(
 
 	'rewrite' => array(
-		'permastruct' => '/foo/%custom_tax%/%article%/%post_id%'
+		'permastruct' => '/foo/%custom_tax%/%article%'
 	),
 
 ) );
