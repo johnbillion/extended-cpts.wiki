@@ -27,7 +27,7 @@ register_extended_post_type( 'article', array(
 		),
 		// The default Title column:
 		'title',
-		// A post field column:
+		// A meta field column:
 		'published' => array(
 			'title'       => 'Published',
 			'meta_key'    => 'published_date',
