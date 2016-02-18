@@ -24,7 +24,7 @@ register_extended_post_type( 'article', array(
 ) );
 ```
 
-All of [WordPress' built-in rewrite tags](https://codex.wordpress.org/Using_Permalinks#Structure_Tags) are supported, including dates and custom taxonomies. The exception is that you must use the post type name as a rewrite tag instead of `%postname%`, which is `%article%` in the above example.
+All of [WordPress' built-in rewrite tags](https://codex.wordpress.org/Using_Permalinks#Structure_Tags) are supported, including dates and custom taxonomies.
 
 ## Rewrite Rule Testing
 
