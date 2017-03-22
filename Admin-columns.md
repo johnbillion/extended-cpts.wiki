@@ -88,9 +88,9 @@ You can control where each term links to with the `link` parameter, which accept
 ),
 ```
 
-`view` links to the term archive on the front end.
-`edit` links to the edit screen for the term.
-`list` links to the post type list screen for that term.
+`view` links to the term archive on the front end.  
+`edit` links to the edit screen for the term.  
+`list` links to the post type list screen for that term.  
 
 ### Featured Image
 
@@ -158,9 +158,9 @@ You can control where each connection links to with the `link` parameter, which 
 ),
 ```
 
-`view` links to the connected post permalink.
-`edit` links to the edit screen for the connected post.
-`list` links to the post type list screen for the connection.
+`view` links to the connected post permalink.  
+`edit` links to the edit screen for the connected post.  
+`list` links to the post type list screen for the connection.  
 
 ### Custom Callback
 
