@@ -13,6 +13,8 @@ Filter the arguments for this post type.
 <dd><em>(array)</em> The post type arguments.</dd>
 </dl>
 
+---
+
 ## ext-cpts/{$post_type}/names
 
 ```php
@@ -28,10 +30,12 @@ Filter the names for this post type.
 <dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
 </dl>
 
+---
+
 ## ext-cpts/{$post_type}/instance
 
 ```php
-do_action( "ext-cpts/{$post_type}/instance", $instance )
+do_action( "ext-cpts/{$post_type}/instance", Extended_CPT $instance )
 ```
 
 Fired when the extended post type instance is set up.
