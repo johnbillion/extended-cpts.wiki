@@ -124,4 +124,6 @@ Any filter can be restricted so it's only shown to users with a given capability
 
 ## Optional Parameters
 
-The `title` parameter is actually optional for any filter. If omitted, a title will be generated based on the meta key, taxonomy name, etc.
+The `title` parameter is optional for any filter. If omitted, a title will be generated based on the meta key or taxonomy name.
+
+The `meta_query` parameter can be used to pass an array of arguments to the `WP_Meta_Query` that's generated when filtering the screen by meta fields.
