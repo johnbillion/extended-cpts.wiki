@@ -162,9 +162,9 @@ You can control where each connection links to with the `link` parameter, which 
 `edit` links to the edit screen for the connected post.  
 `list` links to the post type list screen for the connection.  
 
-### Custom Callback
+### Custom Function
 
-If you don't want to use one of Extended CPT's built-in column types, you can use a custom callback function to output your column value by using the `function` parameter. Anything callable can be passed as the value, such as a function name or a closure.
+If you don't want to use one of Extended CPT's built-in column types, you can use a callback function to output your column value by using the `function` parameter. Anything callable can be passed as the value, such as a function name or a closure.
 
 ```php
 'my_column' => array(
@@ -181,6 +181,8 @@ If you don't want to use one of Extended CPT's built-in column types, you can us
 	'function' => 'my_custom_function',
 ),
 ```
+
+Note that the function does not get passed any parameters, so it must use the global `$post` object.
 
 ## Restricting Visibility by User Capability
 
@@ -218,6 +220,6 @@ Any column can be made the default sort column (instead of the default `Title` c
 
 ## Optional Parameters
 
-The `title` parameter is actually optional for any column. If omitted, a title will be generated based on the meta key, taxonomy name, connection name, etc.
+The `title` parameter is optional for any column. If omitted, a title will be generated based on the meta key, taxonomy name, post field, connection name, or connection value.
 
 The `sortable` parameter can be used (with a value of boolean `false`) to prevent a column from being sortable, if it normally is.
