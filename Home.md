@@ -22,4 +22,4 @@ Other:
 
 API reference:
 
-* [[Available filters]]
+* [[Available filters and actions]]
