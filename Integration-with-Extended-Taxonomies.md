@@ -51,7 +51,7 @@
 
 #### Example:
 ```php
-register_extended_post_type( 'book_type', 'book', array(  // register onto custom post type `book`
+register_extended_taxonomy( 'book_type', 'book', array(  // register onto custom post type `book`
 	'meta_box' => 'simple',
         'checked_ontop' => true,
         'dashboard_glance' => true,
