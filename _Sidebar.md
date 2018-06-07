@@ -1,4 +1,4 @@
-Registering post types:
+Registering post types::
 
 * [[Basic usage]]
 
