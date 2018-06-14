@@ -9,7 +9,7 @@ Extended CPTs provides built-in columns which display post meta fields, taxonomy
   * [Featured Image](#featured-image)
   * [Post Field](#post-field)
   * [Posts 2 Posts Connection](#posts-2-posts-connection)
-  * [Custom Callback](#custom-callback)
+  * [Custom Function](#custom-function)
 * [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
 * [Default Sort Column](#default-sort-column)
 * [Optional Parameters](#optional-parameters)
