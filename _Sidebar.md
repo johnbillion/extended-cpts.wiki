@@ -1,6 +1,7 @@
 Basic usage:
 
 * [[Registering post types]]
+* [[Registering taxonomies]]
 
 Admin UI:
 
@@ -14,11 +15,6 @@ Front End:
 * [[Query vars for sorting]]
 * [[Query vars for filtering]]
 * [[Other front-end parameters]]
-
-Other:
-
-* [[Extending existing post types]]
-* [[Integration with Extended Taxonomies]]
 
 API reference:
 
