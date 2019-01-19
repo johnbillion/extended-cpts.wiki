@@ -40,13 +40,3 @@ register_extended_post_type( 'article', array(
 	'dashboard_glance' => false
 ) );
 ```
-
-## Show in Feed
-
-Posts of this post type can be added to the site's main RSS feed by passing boolean `true` to the `show_in_feed` parameter.
-
-```php
-register_extended_post_type( 'article', array(
-	'show_in_feed' => true
-) );
-```
