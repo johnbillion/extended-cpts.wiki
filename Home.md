@@ -19,7 +19,6 @@ Front End:
 Other:
 
 * [[Extending existing post types]]
-* [[Integration with Extended Taxonomies]]
 
 API reference:
 
