@@ -3,7 +3,7 @@ The `register_extended_taxonomy()` is a wrapper for WordPress' own `register_tax
 The function's signature looks like this:
 
 ```php
-function register_extended_taxonomy( string $taxonomy, string|string[] $object_type, array $args = [], string[] $names = [] ) : Extended_Taxonomy
+function register_extended_taxonomy( string $taxonomy, $object_type, array $args = [], array $names = [] ) : Extended_Taxonomy
 ```
 
 Need a simple taxonomy with no frills? You can register a taxonomy with two parameters:
