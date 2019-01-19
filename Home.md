@@ -16,10 +16,6 @@ Front End:
 * [[Query vars for filtering]] - `site_filters`
 * [[Other front-end parameters]] - `show_in_feed`
 
-Other:
-
-* [[Extending existing post types]]
-
 API reference:
 
 * [[Available filters and actions]]
