@@ -1,6 +1,6 @@
-Registering post types:
+Basic usage:
 
-* [[Basic usage]]
+* [[Registering post types]]
 
 Admin UI:
 
