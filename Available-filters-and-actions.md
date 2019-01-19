@@ -47,6 +47,8 @@ Fired when the extended post type instance is set up.
 <dd><em>(Extended_CPT)</em> The extended post type instance.</dd>
 </dl>
 
+---
+
 ## ext-taxos/{$taxonomy}/args
 
 ```php
