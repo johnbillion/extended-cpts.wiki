@@ -6,9 +6,7 @@ The "Featured Image" text used in various places in the admin area can be replac
 
 ```php
 register_extended_post_type( 'company', array(
-
 	'featured_image' => 'Corporate Logo'
-
 ) );
 ```
 
@@ -19,9 +17,7 @@ The "Enter Title Here" text used as the placeholder text in the title field on t
 
 ```php
 register_extended_post_type( 'company', array(
-
 	'enter_title_here' => 'Company Name'
-
 ) );
 ```
 
@@ -31,9 +27,7 @@ Quick Edit functionality is enabled for all post types by default. Quick Edit ca
 
 ```php
 register_extended_post_type( 'article', array(
-
 	'quick_edit' => false
-
 ) );
 ```
 
@@ -43,12 +37,16 @@ An entry is added to the "At a Glance" dashboard widget for your post type by de
 
 ```php
 register_extended_post_type( 'article', array(
-
 	'dashboard_glance' => false
-
 ) );
 ```
 
-## Archive Links in Nav Menus
+## Show in Feed
 
-Adding a post type archive link to a nav menu is now handled natively since WordPress 4.4.
+Posts of this post type can be added to the site's main RSS feed by passing boolean `true` to the `show_in_feed` parameter.
+
+```php
+register_extended_post_type( 'article', array(
+	'show_in_feed' => true
+) );
+```
