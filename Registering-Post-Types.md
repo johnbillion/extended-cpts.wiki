@@ -3,7 +3,7 @@ The `register_extended_post_type()` function is the core of Extended CPTs. It's 
 The function's signature looks like this:
 
 ```php
-function register_extended_post_type( string $post_type, array $args = array(), string[] $names = array() ) : Extended_CPT
+function register_extended_post_type( string $post_type, array $args = [], string[] $names = [] ) : Extended_CPT
 ```
 
 Need a simple post type with no frills? You can register a post type with a single parameter:
