@@ -182,7 +182,9 @@ If you don't want to use one of Extended CPT's built-in column types, you can us
 ),
 ```
 
-Note that the function does not get passed any parameters, so it must use the global `$post` object.
+**For post types:** Note that the function does not get passed any parameters, so it must use the global `$post` object.
+
+**For taxonomies:** The function is passed the term ID as its first parameter.
 
 ## Restricting Visibility by User Capability
 
