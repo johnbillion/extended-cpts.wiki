@@ -48,7 +48,7 @@ Bam, we have a 'Stories' taxonomy attached to the Post post type, with correctly
 
 ### Default arguments for custom taxonomies.
 Several of these differ from the defaults in WordPress' register_taxonomy() function.
-`
+```php
 'public'            => true,  
 'show_ui'           => true,  
 'hierarchical'      => true,  
@@ -60,4 +60,4 @@ Several of these differ from the defaults in WordPress' register_taxonomy() func
 'checked_ontop'     => null,  # Custom arg  //   
 'admin_cols'        => null,  # Custom arg  // added admin columns  
 'required'          => false, # Custom arg  // 
-` 
+```
