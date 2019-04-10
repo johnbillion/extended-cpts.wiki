@@ -54,4 +54,9 @@ Several of these differ from the defaults in WordPress' register_taxonomy() func
 'hierarchical'      => true,
 'query_var'         => true,
 'exclusive'         => false, # Custom arg  // true means: just one can be selected
-'allow_hierarchy'   => false, # Custom arg  
+'allow_hierarchy'   => false, # Custom arg  //
+'meta_box'          => null,  # Custom arg  // can be null, 'simple', 'radio', 'dropdown' -> 'radio' and 'dropdown' just allow exclusive choices (will overwrite the set choise), simple has exclusive and multi options
+'dashboard_glance'  => false, # Custom arg  // show or not on dashboard glance
+'checked_ontop'     => null,  # Custom arg  // 
+'admin_cols'        => null,  # Custom arg  // added admin columns
+'required'          => false, # Custom arg  //
