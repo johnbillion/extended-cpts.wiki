@@ -43,3 +43,15 @@ register_extended_taxonomy( 'story', 'post', array(
 ```
 
 Bam, we have a 'Stories' taxonomy attached to the Post post type, with correctly generated labels and term updated messages, radio buttons in place of the standard meta box for this taxonomy on the post editing screen, a custom column in the admin area (you need to handle the term meta population yourself), and a count of the terms in this taxonomy in the 'At a Glance' dashboard widget.
+
+
+
+### Default arguments for custom taxonomies.
+Several of these differ from the defaults in WordPress' register_taxonomy() function.
+
+'public'            => true,
+'show_ui'           => true,
+'hierarchical'      => true,
+'query_var'         => true,
+'exclusive'         => false, # Custom arg  // true means: just one can be selected
+'allow_hierarchy'   => false, # Custom arg  
