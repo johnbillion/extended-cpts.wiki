@@ -108,8 +108,6 @@ Displays a select dropdown populated with all the available terms for the given 
 ),
 ```
 
-Note that this filter type requires the [Extended Taxonomies library](https://github.com/johnbillion/extended-taxos) to be present.
-
 ## Restricting Visibility by User Capability
 
 Any filter can be restricted so it's only shown to users with a given capability by using the `cap` parameter:
