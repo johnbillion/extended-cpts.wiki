@@ -2,6 +2,15 @@ Extended CPTs provides several controls that can be added to the top of the post
 
 Admin filters are specified with the `admin_filters` parameter.
 
+* [Example](#example)
+* [Available filter types](#available-filter-types)
+  * [Post Meta Field Dropdown](#post-meta-field-dropdown)
+  * [Post Meta Field Search Box](#post-meta-field-search-box)
+  * [Post Meta Field Exists Checkbox/Dropdown](#post-meta-field-exists-checkboxdropdown)
+  * [Taxonomy Terms Dropdown](#taxonomy-terms-dropdown)
+* [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
+* [Optional Parameters](#optional-parameters)
+
 ## Example
 
 ```php
