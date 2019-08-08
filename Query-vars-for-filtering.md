@@ -72,11 +72,21 @@ The `meta_query` parameter documented above is also supported.
 
 ### Post Meta Field Exists
 
-Allow posts to be filtered by posts which contain a meta field with the given meta key, regardless of its value (more specifically, if its value isn't empty-like, such as `0` or `false`), by using the `meta_exists` parameter:
+Allow posts to be filtered by posts which contain a meta field with the given meta key and a non-empty value, by using the `meta_exists` parameter. This performs a `NOT IN ( '', '0', 'false', 'null' )` query for the meta value.
+
+```php
+'complete' => array(
+	'meta_exists' => 'complete'
+),
+```
+
+### Post Meta Key Exists
+
+Allow posts to be filtered by posts which contain a meta field with the given meta key, regardless of its value, by using the `meta_key_exists` parameter. This performs an `EXISTS` query for the meta key.
 
 ```php
 'help_needed' => array(
-	'meta_exists' => 'help_needed'
+	'meta_key_exists' => 'help_needed'
 ),
 ```
 
