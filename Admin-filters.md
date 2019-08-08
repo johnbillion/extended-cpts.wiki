@@ -160,6 +160,8 @@ Any filter can be restricted so it's only shown to users with a given capability
 
 The `title` parameter is optional for any filter. If omitted, a title will be generated based on the meta key or taxonomy name. The title is used to label the field as appropriate.
 
+The `default` parameter can be used to specify a default value for the filter, which means the post list will be filtered by that value by default.
+
 The `meta_query` parameter can be used to pass an array of arguments to the `WP_Meta_Query` that's generated when filtering the screen by meta fields.
 
 The `label` parameter is optional and will be generated based on the filter type if omitted. This is used for the `<label>` that's only shown to screen readers for certain filter types.
