@@ -7,6 +7,7 @@ Admin filters are specified with the `admin_filters` parameter.
   * [Post Meta Field Dropdown](#post-meta-field-dropdown)
   * [Post Meta Field Search Box](#post-meta-field-search-box)
   * [Post Meta Field Exists Checkbox/Dropdown](#post-meta-field-exists-checkboxdropdown)
+  * [Post Meta Key Exists Checkbox/Dropdown](#post-meta-key-exists-checkboxdropdown)
   * [Taxonomy Terms Dropdown](#taxonomy-terms-dropdown)
 * [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
 * [Optional Parameters](#optional-parameters)
@@ -82,14 +83,14 @@ Displays a text input for searching for posts that have that value for the given
 
 ### Post Meta Field Exists Checkbox/Dropdown
 
-Displays a checkbox or a select dropdown for filtering by posts which have a meta field with the given key, regardless of its value (more specifically, if its value isn't empty-like, such as `0` or `false`).
+Displays a checkbox or a select dropdown for filtering by posts which have a meta field with the given key and a non-empty value. This performs a `NOT IN ( '', '0', 'false', 'null' )` query for the meta value.
 
 If just one value is passed as the `meta_exists` parameter, a checkbox will be shown:
 
 ```php
 'help_needed' => array(
 	'meta_exists' => array(
-		'help_needed' => 'Help Needed',
+		'complete' => 'Complete',
 	),
 ),
 ```
@@ -100,6 +101,32 @@ If multiple values are passed, a select dropdown will be shown for the user to c
 'review_type' => array(
 	'title'       => 'Review Type',
 	'meta_exists' => array(
+		'complete' => 'Complete',
+		'broken'   => 'Broken',
+	),
+),
+```
+
+### Post Meta Key Exists Checkbox/Dropdown
+
+Displays a checkbox or a select dropdown for filtering by posts which have a meta field with the given key, regardless of its value. This performs an `EXISTS` query for the meta key.
+
+If just one value is passed as the `meta_key_exists` parameter, a checkbox will be shown:
+
+```php
+'help_needed' => array(
+	'meta_key_exists' => array(
+		'help_needed' => 'Help Needed',
+	),
+),
+```
+
+If multiple values are passed, a select dropdown will be shown for the user to choose from:
+
+```php
+'review_type' => array(
+	'title'       => 'Review Type',
+	'meta_key_exists' => array(
 		'editors_choice' => 'Editors choice',
 		'help_needed'    => 'Help Needed',
 	),
