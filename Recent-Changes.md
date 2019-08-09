@@ -1,6 +1,6 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and other new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
-## 4.2.6
+## 4.2.6 - 2018-09-08
 
 It's now possible to specify a `default` argument in a filter, so posts are filtered by that value by default. Example:
 
