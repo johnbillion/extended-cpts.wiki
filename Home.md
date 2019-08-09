@@ -1,3 +1,5 @@
+Not your first time here? See [[Recent Changes for Developers]] to see what features are new in recent versions of Extended CPTs.
+
 Basic usage:
 
 * [[Registering post types]] - `register_extended_post_type()`
