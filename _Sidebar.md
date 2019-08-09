@@ -1,21 +1,21 @@
-Basic usage:
+### Basic Usage
 
 * [[Registering post types]]
 * [[Registering taxonomies]]
 
-Admin UI:
+### Admin UI
 
 * [[Admin columns]]
 * [[Admin filters]]
 * [[Other admin parameters]]
 
-Front End:
+### Front End
 
 * [[Custom permalink structures]]
 * [[Query vars for sorting]]
 * [[Query vars for filtering]]
 * [[Other front-end parameters]]
 
-API reference:
+### API Reference
 
 * [[Available filters and actions]]
