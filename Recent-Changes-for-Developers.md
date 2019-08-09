@@ -45,4 +45,4 @@ No developer-facing changes.
 
 ## 4.2.0 (2017-11-01)
 
-Any value that can be passed through `strtotime()` can now be used when using an admin column that uses `date_format`. Previously this was restricted to just Unix and MySQL format timestamps.
+Any value that can be passed through `strtotime()` can now be used when using [an admin column that uses `date_format`](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#post-meta-field). Previously this was restricted to just Unix and MySQL format timestamps.
