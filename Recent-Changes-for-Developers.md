@@ -2,7 +2,7 @@ This page lists changes made in recent versions of Extended CPTs that are of int
 
 ## 4.2.6 - 2019-08-08
 
-It's now possible to specify a `default` argument in a filter, so posts are filtered by that value by default. Example:
+It's now possible to specify [a `default` argument in a filter](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters), so posts are filtered by that value by default. Example:
 
 ```php
 'admin_filters' => array(
@@ -13,7 +13,7 @@ It's now possible to specify a `default` argument in a filter, so posts are filt
 ),
 ```
 
-A `meta_key_exists` filter type has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs. Example:
+[A `meta_key_exists` filter type](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-meta-key-exists-checkboxdropdown) has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs. Example:
 
 ```php
 'help_needed' => array(
@@ -29,7 +29,7 @@ No developer-facing changes.
 
 ## 4.2.4 - 2019-06-17
 
-An optional `label` argument can now be passed to most filter to control the text used for the `<label>` element for the field. A sensible default is used depending on the filter type, and it's unlikely you'll need to change this.
+An [optional `label` argument](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters) can now be passed to most filters to control the text used for the `<label>` element for the field. A sensible default is used depending on the filter type, and it's unlikely you'll need to change this.
 
 ## 4.2.3 - 2019-09-08
 
@@ -45,4 +45,4 @@ No developer-facing changes.
 
 ## 4.2.0 - 2017-11-01
 
-Any value that can be passed through `strtotime()` can now be used when using a filter that uses `date_format`. Previously this was restricted to just Unix and MySQL format timestamps.
+Any value that can be passed through `strtotime()` can now be used when using an admin column that uses `date_format`. Previously this was restricted to just Unix and MySQL format timestamps.
