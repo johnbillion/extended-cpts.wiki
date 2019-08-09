@@ -1,5 +1,6 @@
 ### Basic Usage
 
+* [[Recent Changes for Developers]]
 * [[Registering post types]]
 * [[Registering taxonomies]]
 
