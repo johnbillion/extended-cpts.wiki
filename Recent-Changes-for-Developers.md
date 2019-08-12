@@ -1,27 +1,16 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and other new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
+## 4.3.0 (2019-08-12)
+
+The [`title_icon` and `title_cb` parameters](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#column-titles) were introduced for displaying a Dashicon or complex markup in post type listing screen column titles.
+
+[The `dashboard_activity` argument](https://github.com/johnbillion/extended-cpts/wiki/Other-admin-parameters#dashboard-recently-published-feed) was added to allow the post type to be included in the `Recently Published` section of the `Activity` widget on the dashboard.
+
 ## 4.2.6 (2019-08-08)
 
-It's now possible to specify [a `default` argument in a filter](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters), so posts are filtered by that value by default. Example:
+It's now possible to specify [a `default` argument in a filter](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters), so posts are filtered by that value by default.
 
-```php
-'admin_filters' => array(
-	'colour' => array(
-		'meta_key' => 'colour',
-		'default'  => 'red',
-	),
-),
-```
-
-[A `meta_key_exists` filter type](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-meta-key-exists-checkboxdropdown) has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs. Example:
-
-```php
-'help_needed' => array(
-	'meta_key_exists' => array(
-		'help_needed' => 'Help Needed',
-	),
-),
-```
+[A `meta_key_exists` filter type](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-meta-key-exists-checkboxdropdown) has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs.
 
 ## 4.2.5 (2019-06-27)
 
