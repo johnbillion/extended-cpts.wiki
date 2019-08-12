@@ -9,6 +9,7 @@ Admin filters are specified with the `admin_filters` parameter.
   * [Post Meta Field Exists Checkbox/Dropdown](#post-meta-field-exists-checkboxdropdown)
   * [Post Meta Key Exists Checkbox/Dropdown](#post-meta-key-exists-checkboxdropdown)
   * [Post Author Dropdown](#post-author-dropdown)
+  * [Post Date Picker](#post-date-picker)
   * [Taxonomy Terms Dropdown](#taxonomy-terms-dropdown)
 * [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
 * [Optional Parameters](#optional-parameters)
@@ -153,6 +154,31 @@ Displays a select dropdown of all authors of this post type:
 	'post_author' => true,
 ],
 ```
+
+### Post Date Picker
+
+Parameter: `post_date`
+
+Displays a date picker (using the browser's native `date` input type). Typically used to provide `From` and `To` date range selection functionality:
+
+```php
+'post_after' => [
+	'post_date'  => 'after',
+	'date_query' => [
+		'column' => 'post_modified_gmt',
+	],
+],
+'post_before' => [
+	'post_date'  => 'before',
+	'date_query' => [
+		'column' => 'post_modified_gmt',
+	],
+],
+```
+
+The value of the `post_date` parameter is the name of the field to use in [the `date_query` portion of the query] (https://developer.wordpress.org/reference/classes/wp_query/#date-parameters) and probably doesn't work well with anything other than `after` and `before`.
+
+The optional `date_query` parameter can be used to pass additional parameters to the date query.
 
 ### Taxonomy Terms Dropdown
 
