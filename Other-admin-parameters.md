@@ -40,3 +40,13 @@ register_extended_post_type( 'article', array(
 	'dashboard_glance' => false
 ) );
 ```
+
+## Dashboard "Recently Published" Item
+
+It's possible to include your post type in the "Recently Published" section of the "Activity" widget on the dashboard. This isn't enabled by default, and can be enabled by passing boolean `true` to the `dashboard_activity` parameter.
+
+```php
+register_extended_post_type( 'article', array(
+	'dashboard_activity' => true
+) );
+```
