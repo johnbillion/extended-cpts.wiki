@@ -8,6 +8,7 @@ Admin filters are specified with the `admin_filters` parameter.
   * [Post Meta Field Search Box](#post-meta-field-search-box)
   * [Post Meta Field Exists Checkbox/Dropdown](#post-meta-field-exists-checkboxdropdown)
   * [Post Meta Key Exists Checkbox/Dropdown](#post-meta-key-exists-checkboxdropdown)
+  * [Post Author Dropdown](#post-author-dropdown)
   * [Taxonomy Terms Dropdown](#taxonomy-terms-dropdown)
 * [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
 * [Optional Parameters](#optional-parameters)
@@ -38,6 +39,8 @@ register_extended_post_type( 'article', array(
 ## Available filter types
 
 ### Post Meta Field Dropdown
+
+Parameter: `meta_key`
 
 Displays a select dropdown populated with all the existing values for the given meta key:
 
@@ -72,6 +75,8 @@ You can also manually specify a list of values if you wish, either as a list or 
 
 ### Post Meta Field Search Box
 
+Parameter: `meta_search_key`
+
 Displays a text input for searching for posts that have that value for the given meta key. Uses a `LIKE '%{value}%'` query in SQL.
 
 ```php
@@ -82,6 +87,8 @@ Displays a text input for searching for posts that have that value for the given
 ```
 
 ### Post Meta Field Exists Checkbox/Dropdown
+
+Parameter: `meta_exists`
 
 Displays a checkbox or a select dropdown for filtering by posts which have a meta field with the given key and a non-empty value. This performs a `NOT IN ( '', '0', 'false', 'null' )` query for the meta value.
 
@@ -109,6 +116,8 @@ If multiple values are passed, a select dropdown will be shown for the user to c
 
 ### Post Meta Key Exists Checkbox/Dropdown
 
+Parameter: `meta_key_exists`
+
 Displays a checkbox or a select dropdown for filtering by posts which have a meta field with the given key, regardless of its value. This performs an `EXISTS` query for the meta key.
 
 If just one value is passed as the `meta_key_exists` parameter, a checkbox will be shown:
@@ -133,7 +142,21 @@ If multiple values are passed, a select dropdown will be shown for the user to c
 ),
 ```
 
+### Post Author Dropdown
+
+Parameter: `post_author`
+
+Displays a select dropdown of all authors of this post type:
+
+```php
+'author' => [
+	'post_author' => true,
+],
+```
+
 ### Taxonomy Terms Dropdown
+
+Parameter: `taxonomy`
 
 Displays a select dropdown populated with all the available terms for the given taxonomy:
 
@@ -145,6 +168,8 @@ Displays a select dropdown populated with all the available terms for the given 
 ```
 
 ## Restricting Visibility by User Capability
+
+Parameter: `cap`
 
 Any filter can be restricted so it's only shown to users with a given capability by using the `cap` parameter:
 
