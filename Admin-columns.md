@@ -12,6 +12,7 @@ Extended CPTs provides built-in columns which display post meta fields, taxonomy
   * [Custom Function](#custom-function)
 * [Restricting Visibility by User Capability](#restricting-visibility-by-user-capability)
 * [Default Sort Column](#default-sort-column)
+* [Column Titles](#column-titles)
 * [Optional Parameters](#optional-parameters)
 
 ## Example
@@ -220,8 +221,34 @@ Any column can be made the default sort column (instead of the default `Title` c
 ),
 ```
 
-## Optional Parameters
+## Column Titles
 
-The `title` parameter is optional for any column. If omitted, a title will be generated based on the meta key, taxonomy name, post field, connection name, or connection value.
+The `title` parameter is optional for any column. If omitted, a title will be generated based on the meta key, taxonomy name, post field, connection name, or connection value as appropriate.
+
+The `title_icon` parameter allows you to specify a name of a Dashicon to use as the column title. Example:
+
+```php
+'admin_cols' => [
+	'expires' => [
+		'title_icon'  => 'dashicons-calendar-alt',
+		'meta_key'    => 'expiry_date',
+		'date_format' => 'd/m/Y',
+	],
+],
+```
+
+The `title_cb` parameter allows you to specify a callback function which generates the column title. Use this for complex requirements or if you need the title to include HTML. Example:
+
+```php
+'admin_cols' => [
+	'expires' => [
+		'title_cb' => function() {
+			return '<b>Amazing</b> Field';
+		},
+		'meta_key' => 'expiry_date',
+	],
+],
+
+## Optional Parameters
 
 The `sortable` parameter can be used (with a value of boolean `false`) to prevent a column from being sortable, if it normally is.
