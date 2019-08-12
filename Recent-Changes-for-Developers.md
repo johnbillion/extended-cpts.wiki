@@ -2,6 +2,8 @@ This page lists changes made in recent versions of Extended CPTs that are of int
 
 ## 4.3.0 (2019-08-12)
 
+Two new post type listing screen filters were introduced: [`post_author` for an author dropdown](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown), and [`post_date` for a date picker](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-date-picker).
+
 The [`title_icon` and `title_cb` parameters](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#column-titles) were introduced for displaying a Dashicon or complex markup in post type listing screen column titles.
 
 [The `dashboard_activity` argument](https://github.com/johnbillion/extended-cpts/wiki/Other-admin-parameters#dashboard-recently-published-feed) was added to allow the post type to be included in the `Recently Published` section of the `Activity` widget on the dashboard.
