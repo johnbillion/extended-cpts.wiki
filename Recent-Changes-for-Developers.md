@@ -2,21 +2,18 @@ This page lists changes made in recent versions of Extended CPTs that are of int
 
 ## 4.3.1 (2019-08-13)
 
-The `post_author` filter [now accepts an `options` array or callback](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown).
+* The `post_author` filter [now accepts an `options` array or callback](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown).
 
 ## 4.3.0 (2019-08-12)
 
-Two new post type listing screen filters were introduced: [`post_author` for an author dropdown](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown), and [`post_date` for a date picker](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-date-picker).
-
-The [`title_icon` and `title_cb` parameters](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#column-titles) were introduced for displaying a Dashicon or complex markup in post type listing screen column titles.
-
-[The `dashboard_activity` argument](https://github.com/johnbillion/extended-cpts/wiki/Other-admin-parameters#dashboard-recently-published-feed) was added to allow the post type to be included in the `Recently Published` section of the `Activity` widget on the dashboard.
+* Two new post type listing screen filters were introduced: [`post_author` for an author dropdown](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown), and [`post_date` for a date picker](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-date-picker).
+* The [`title_icon` and `title_cb` parameters](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#column-titles) were introduced for displaying a Dashicon or complex markup in post type listing screen column titles.
+* [The `dashboard_activity` argument](https://github.com/johnbillion/extended-cpts/wiki/Other-admin-parameters#dashboard-recently-published-feed) was added to allow the post type to be included in the `Recently Published` section of the `Activity` widget on the dashboard.
 
 ## 4.2.6 (2019-08-08)
 
-It's now possible to specify [a `default` argument in a filter](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters), so posts are filtered by that value by default.
-
-[A `meta_key_exists` filter type](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-meta-key-exists-checkboxdropdown) has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs.
+* It's now possible to specify [a `default` argument in a filter](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters), so posts are filtered by that value by default.
+* [A `meta_key_exists` filter type](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-meta-key-exists-checkboxdropdown) has been introduced, which performs a real `EXISTS` query on the meta key rather than the truthy meta value query that the `meta_exists` filter performs.
 
 ## 4.2.5 (2019-06-27)
 
@@ -24,7 +21,7 @@ No developer-facing changes.
 
 ## 4.2.4 (2019-06-17)
 
-An [optional `label` argument](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters) can now be passed to most filters to control the text used for the `<label>` element for the field. A sensible default is used depending on the filter type, and it's unlikely you'll need to change this.
+* An [optional `label` argument](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#optional-parameters) can now be passed to most filters to control the text used for the `<label>` element for the field. A sensible default is used depending on the filter type, and it's unlikely you'll need to change this.
 
 ## 4.2.3 (2019-09-08)
 
@@ -40,4 +37,4 @@ No developer-facing changes.
 
 ## 4.2.0 (2017-11-01)
 
-Any value that can be passed through `strtotime()` can now be used when using [an admin column that uses `date_format`](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#post-meta-field). Previously this was restricted to just Unix and MySQL format timestamps.
+* Any value that can be passed through `strtotime()` can now be used when using [an admin column that uses `date_format`](https://github.com/johnbillion/extended-cpts/wiki/Admin-columns#post-meta-field). Previously this was restricted to just Unix and MySQL format timestamps.
