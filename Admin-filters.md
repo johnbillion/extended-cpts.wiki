@@ -155,6 +155,23 @@ Displays a select dropdown of all authors of this post type:
 ],
 ```
 
+You can also manually specify a list of user IDs if you wish, either as a list or as a callback function:
+
+```php
+'author' => array(
+	'post_author' => true,
+	'options'     => array( 1, 7, 35, 220 ),
+	),
+),
+```
+
+```php
+'author' => array(
+	'post_author' => true,
+	'options'     => 'get_author_values',
+),
+```
+
 ### Post Date Picker
 
 Parameter: `post_date`
