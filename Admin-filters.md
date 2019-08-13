@@ -193,7 +193,7 @@ Displays a date picker (using the browser's native `date` input type). Typically
 ],
 ```
 
-The value of the `post_date` parameter is the name of the field to use in [the `date_query` portion of the query] (https://developer.wordpress.org/reference/classes/wp_query/#date-parameters) and probably doesn't work well with anything other than `after` and `before`.
+The value of the `post_date` parameter is the name of the field to use in [the `date_query` portion of the query](https://developer.wordpress.org/reference/classes/wp_query/#date-parameters) and probably doesn't work well with anything other than `after` and `before`.
 
 The optional `date_query` parameter can be used to pass additional parameters to the date query.
 
