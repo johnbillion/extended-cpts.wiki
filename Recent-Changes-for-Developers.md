@@ -1,5 +1,9 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and other new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
+## 4.3.1 (2019-08-13)
+
+The `post_author` filter [now accepts an `options` array or callback](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown).
+
 ## 4.3.0 (2019-08-12)
 
 Two new post type listing screen filters were introduced: [`post_author` for an author dropdown](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-author-dropdown), and [`post_date` for a date picker](https://github.com/johnbillion/extended-cpts/wiki/Admin-filters#post-date-picker).
