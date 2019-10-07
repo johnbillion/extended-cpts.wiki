@@ -248,6 +248,7 @@ The `title_cb` parameter allows you to specify a callback function which generat
 		'meta_key' => 'expiry_date',
 	],
 ],
+```
 
 ## Optional Parameters
 
