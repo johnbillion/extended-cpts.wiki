@@ -1,5 +1,9 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and other new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
+## 4.4.0 (2020-07-08)
+
+* The [`block_editor` argument](https://github.com/johnbillion/extended-cpts/wiki/Other-admin-parameters#force-enable-or-disable-the-block-editor) was introduced.
+
 ## 4.3.3 (2020-04-22)
 
 No developer-facing changes.
