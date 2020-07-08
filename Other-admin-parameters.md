@@ -53,7 +53,7 @@ register_extended_post_type( 'article', array(
 
 ## Force Enable or Disable the Block Editor
 
-It's possible to force enable or disable the block editor for a post type with the `block_editor` argument, although the primary use of this argument is to prevent the block editor from being used by setting it to false when `show_in_rest` is set to true. This must be used in combination with the `show_in_rest` argument.
+It's possible to force enable or disable the block editor for a post type with the `block_editor` argument, although the primary use of this argument is to prevent the block editor from being used by setting it to false when `show_in_rest` is set to true. This _must_ be used in combination with the `show_in_rest` argument.
 
 
 ```php
