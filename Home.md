@@ -9,7 +9,7 @@ Not your first time here? See [[Recent Changes for Developers]] to see what feat
 
 * [[Admin columns]] - `admin_cols`
 * [[Admin filters]] - `admin_filters`
-* [[Other admin parameters]] - `featured_image`, `enter_title_here`, `quick_edit`, `dashboard_glance`
+* [[Other admin parameters]] - `featured_image`, `enter_title_here`, `quick_edit`, `dashboard_glance`, `dashboard_activity`, `block_editor`
 
 ### Front End
 
