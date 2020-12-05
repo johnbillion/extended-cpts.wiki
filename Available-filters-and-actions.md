@@ -13,6 +13,10 @@ Filter the arguments for this post type.
 <dd><em>(array)</em> The post type arguments.</dd>
 </dl>
 
+### Since
+
+2.4.0
+
 ---
 
 ## ext-cpts/{$post_type}/names
@@ -29,6 +33,10 @@ Filter the plural, singular, and slug names for this post type.
 <dt>$names</dt>
 <dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
 </dl>
+
+### Since
+
+2.4.0
 
 ---
 
@@ -49,6 +57,10 @@ Filter the arguments for a post type.
 <dd><em>(string)</em> The post type name.</dd>
 </dl>
 
+### Since
+
+4.4.1
+
 ---
 
 ## ext-cpts/names
@@ -68,6 +80,10 @@ Filter the plural, singular, and slug names for a post type.
 <dd><em>(string)</em> The post type name.</dd>
 </dl>
 
+### Since
+
+4.4.1
+
 ---
 
 ## ext-cpts/{$post_type}/instance
@@ -84,6 +100,10 @@ Fired when the extended post type instance is set up.
 <dt>$instance</dt>
 <dd><em>(Extended_CPT)</em> The extended post type instance.</dd>
 </dl>
+
+### Since
+
+4.0.0
 
 ---
 
@@ -102,6 +122,10 @@ Filter the arguments for this taxonomy.
 <dd><em>(array)</em> The taxonomy arguments.</dd>
 </dl>
 
+### Since
+
+2.0.0
+
 ---
 
 ## ext-taxos/{$taxonomy}/names
@@ -118,6 +142,10 @@ Filter the plural, singular, and slug for this taxonomy.
 <dt>$names</dt>
 <dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
 </dl>
+
+### Since
+
+2.0.0
 
 ---
 
@@ -138,6 +166,10 @@ Filter the arguments for a taxonomy.
 <dd><em>(string)</em> The taxonomy name.</dd>
 </dl>
 
+### Since
+
+4.4.1
+
 ---
 
 ## ext-taxos/names
@@ -157,6 +189,10 @@ Filter the plural, singular, and slug for a taxonomy.
 <dd><em>(string)</em> The taxonomy name.</dd>
 </dl>
 
+### Since
+
+4.4.1
+
 ---
 
 ## ext-taxos/{$taxonomy}/instance
@@ -173,3 +209,7 @@ Fired when the extended taxonomy instance is set up.
 <dt>$instance</dt>
 <dd><em>(Extended_Taxonomy)</em> The extended taxonomy instance.</dd>
 </dl>
+
+### Since
+
+4.0.0
