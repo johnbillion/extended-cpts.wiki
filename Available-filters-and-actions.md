@@ -21,13 +21,51 @@ Filter the arguments for this post type.
 apply_filters( "ext-cpts/{$post_type}/names", array $names )
 ```
 
-Filter the names for this post type.
+Filter the plural, singular, and slug names for this post type.
 
 ### Parameters
 
 <dl>
 <dt>$names</dt>
 <dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
+</dl>
+
+---
+
+## ext-cpts/args
+
+```php
+apply_filters( 'ext-cpts/args', array $args, string $post_type )
+```
+
+Filter the arguments for a post type.
+
+### Parameters
+
+<dl>
+<dt>$args</dt>
+<dd><em>(array)</em> The post type arguments.</dd>
+<dt>$post_type</dt>
+<dd><em>(string)</em> The post type name.</dd>
+</dl>
+
+---
+
+## ext-cpts/names
+
+```php
+apply_filters( 'ext-cpts/names', array $names, string $post_type )
+```
+
+Filter the plural, singular, and slug names for a post type.
+
+### Parameters
+
+<dl>
+<dt>$names</dt>
+<dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
+<dt>$post_type</dt>
+<dd><em>(string)</em> The post type name.</dd>
 </dl>
 
 ---
@@ -72,13 +110,51 @@ Filter the arguments for this taxonomy.
 apply_filters( "ext-taxos/{$taxonomy}/names", array $names )
 ```
 
-Filter the names for this taxonomy.
+Filter the plural, singular, and slug for this taxonomy.
 
 ### Parameters
 
 <dl>
 <dt>$names</dt>
 <dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
+</dl>
+
+---
+
+## ext-taxos/args
+
+```php
+apply_filters( 'ext-taxos/args', array $args, string $post_type )
+```
+
+Filter the arguments for a taxonomy.
+
+### Parameters
+
+<dl>
+<dt>$args</dt>
+<dd><em>(array)</em> The taxonomy arguments.</dd>
+<dt>$taxonomy</dt>
+<dd><em>(string)</em> The taxonomy name.</dd>
+</dl>
+
+---
+
+## ext-taxos/names
+
+```php
+apply_filters( 'ext-taxos/names', array $names, string $post_type )
+```
+
+Filter the plural, singular, and slug for a taxonomy.
+
+### Parameters
+
+<dl>
+<dt>$names</dt>
+<dd><em>(array)</em> The plural, singular, and slug names (if any were specified).</dd>
+<dt>$taxonomy</dt>
+<dd><em>(string)</em> The taxonomy name.</dd>
 </dl>
 
 ---
