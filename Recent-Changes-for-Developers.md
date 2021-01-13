@@ -1,6 +1,6 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and other new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
-## 4.5.0 (2020-01-12)
+## 4.5.0 (2021-01-12)
 
 * PHP 8 support was added. There is no functional change to the library, just the platform dependency in `composer.json` was updated to allow the library to be installed with PHP 8.
 
