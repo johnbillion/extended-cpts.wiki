@@ -12,7 +12,11 @@ Need a simple taxonomy with no frills? You can register a taxonomy with two para
 register_extended_taxonomy( 'location', 'post' );
 ```
 
-Try it. You'll have a hierarchical public taxonomy with an admin UI, and all the labels and term updated messages will be automatically generated. Or for a bit more functionality:
+Try it. You'll have a hierarchical public taxonomy with an admin UI, and all the labels and term updated messages will be automatically generated.
+
+**_Tip: Use a singular name for your taxonomy name, such as `location` instead of `locations`._**
+
+For a bit more functionality:
 
 ```php
 register_extended_taxonomy( 'story', 'post', array(
