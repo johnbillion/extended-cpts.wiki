@@ -30,6 +30,9 @@ add_action( 'init', function() {
 		# Add the post type to the site's main RSS feed:
 		'show_in_feed' => true,
 
+		# Use the block editor:
+		'show_in_rest' => true,
+
 		# Show all posts on the post type archive:
 		'archive' => array(
 			'nopaging' => true
