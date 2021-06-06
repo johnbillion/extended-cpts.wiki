@@ -19,7 +19,7 @@ Try it. You'll have a hierarchical public taxonomy with an admin UI, and all the
 For a bit more functionality:
 
 ```php
-register_extended_taxonomy( 'story', 'post', array(
+register_extended_taxonomy( 'genre', 'story', array(
 
 	# Use radio buttons in the meta box for this taxonomy on the post editing screen:
 	'meta_box' => 'radio',
@@ -39,9 +39,9 @@ register_extended_taxonomy( 'story', 'post', array(
 ), array(
 
 	# Override the base names used for labels:
-	'singular' => 'Story',
-	'plural'   => 'Stories',
-	'slug'     => 'tales'
+	'singular' => 'Genre',
+	'plural'   => 'Genres',
+	'slug'     => 'story-genre'
 
 ) );
 ```
