@@ -92,13 +92,7 @@ Allow posts to be filtered by posts which contain a meta field with the given me
 
 ### Taxonomy Terms
 
-Allow posts to be filtered by their taxonomy terms by using the `taxonomy` parameter. Note that this is just a wrapper for WordPress' built-in taxonomy term filtering, because posts can be filtered by their taxonomy terms by default. Watch out for query var name clashes!
-
-```php
-'my_genre' => array(
-	'taxonomy' => 'genre',
-),
-```
+WordPress allows posts to be filtered by their taxonomy terms by default, so there's no need to implement a filter for taxonomy terms. Note that this does mean that you can't add filtering for a non-public taxonomy, but this isn't something I have plans to implement. PRs welcome if you do need this functionality.
 
 ## Restricting Access to Filters by User Capability
 
