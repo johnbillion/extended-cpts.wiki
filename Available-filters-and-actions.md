@@ -89,7 +89,7 @@ Filter the plural, singular, and slug names for a post type.
 ## ext-cpts/{$post_type}/instance
 
 ```php
-do_action( "ext-cpts/{$post_type}/instance", Extended_CPT $instance )
+do_action( "ext-cpts/{$post_type}/instance", \ExtCPTs\PostType $instance )
 ```
 
 Fired when the extended post type instance is set up.
@@ -98,7 +98,7 @@ Fired when the extended post type instance is set up.
 
 <dl>
 <dt>$instance</dt>
-<dd><em>(Extended_CPT)</em> The extended post type instance.</dd>
+<dd><em>(\ExtCPTs\PostType)</em> The extended post type instance.</dd>
 </dl>
 
 ### Since
@@ -198,7 +198,7 @@ Filter the plural, singular, and slug for a taxonomy.
 ## ext-taxos/{$taxonomy}/instance
 
 ```php
-do_action( "ext-taxos/{$taxonomy}/instance", Extended_Taxonomy $instance )
+do_action( "ext-taxos/{$taxonomy}/instance", \ExtCPTs\Taxonomy $instance )
 ```
 
 Fired when the extended taxonomy instance is set up.
@@ -207,7 +207,7 @@ Fired when the extended taxonomy instance is set up.
 
 <dl>
 <dt>$instance</dt>
-<dd><em>(Extended_Taxonomy)</em> The extended taxonomy instance.</dd>
+<dd><em>(\ExtCPTs\Taxonomy)</em> The extended taxonomy instance.</dd>
 </dl>
 
 ### Since
