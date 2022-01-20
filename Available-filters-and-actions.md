@@ -107,6 +107,27 @@ Fired when the extended post type instance is set up.
 
 ---
 
+## ext-cpts/{$post_type}/admin-instance
+
+```php
+do_action( "ext-cpts/{$post_type}/admin-instance", \ExtCPTs\PostTypeAdmin $instance )
+```
+
+Fired when the extended post type admin instance is set up.
+
+### Parameters
+
+<dl>
+<dt>$instance</dt>
+<dd><em>(\ExtCPTs\PostTypeAdmin)</em> The extended post type admin instance.</dd>
+</dl>
+
+### Since
+
+5.0.0
+
+---
+
 ## ext-taxos/{$taxonomy}/args
 
 ```php
@@ -213,3 +234,24 @@ Fired when the extended taxonomy instance is set up.
 ### Since
 
 4.0.0
+
+---
+
+## ext-taxos/{$taxonomy}/admin-instance
+
+```php
+do_action( "ext-taxos/{$taxonomy}/admin-instance", \ExtCPTs\TaxonomyAdmin $instance )
+```
+
+Fired when the extended taxonomy admin instance is set up.
+
+### Parameters
+
+<dl>
+<dt>$instance</dt>
+<dd><em>(\ExtCPTs\TaxonomyAdmin)</em> The extended taxonomy admin instance.</dd>
+</dl>
+
+### Since
+
+5.0.0
