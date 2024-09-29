@@ -1,6 +1,6 @@
 This page lists changes made in recent versions of Extended CPTs that are of interest to developers, for example new arguments and new features. For a complete changelog, see [the Releases page](https://github.com/johnbillion/extended-cpts/releases).
 
-## 5.0.1 to 5.0.8 (2024-07-08)
+## 5.0.1 to 5.0.9 (2024-09-29)
 
 No developer-facing changes.
 
